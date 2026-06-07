@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# IDE (JetBrains / Android Studio)
+.idea/
+*.iml
+
+# Builds Android (futuro)
+build/
+local.properties
